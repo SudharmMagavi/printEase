@@ -1,0 +1,107 @@
+
+<div style="font-family: var(--font-mono); font-size: 13px; line-height: 1.9; color: var(--color-text-primary); padding: 1rem 0;">
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+
+<div>
+<div style="font-size: 12px; font-weight: 500; color: var(--color-text-secondary); margin-bottom: 8px; font-family: var(--font-sans);">Backend</div>
+<div style="color: var(--color-text-secondary);">printease-backend/</div>
+<div>├── src/</div>
+<div>│&nbsp;&nbsp; ├── <span style="color:#3B8BD4">config/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── db.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── redis.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── s3.ts</div>
+<div>│&nbsp;&nbsp; ├── <span style="color:#3B8BD4">modules/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">auth/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── auth.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── auth.controller.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; └── auth.service.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">users/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">shops/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── shops.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── shops.controller.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; └── shops.service.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">orders/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── orders.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── orders.controller.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── orders.service.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; └── orders.queue.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">documents/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── documents.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; └── documents.service.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">payments/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── payments.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── payments.controller.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; └── razorpay.service.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">pricing/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; ├── pricing.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; │&nbsp;&nbsp; └── pricing.service.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── <span style="color:#1D9E75">notifications/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── <span style="color:#1D9E75">analytics/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── analytics.routes.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; └── analytics.service.ts</div>
+<div>│&nbsp;&nbsp; ├── <span style="color:#3B8BD4">middleware/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── auth.middleware.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── upload.middleware.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── rateLimit.middleware.ts</div>
+<div>│&nbsp;&nbsp; ├── <span style="color:#3B8BD4">utils/</span></div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── geoSearch.ts</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── dynamicPricing.ts</div>
+<div>│&nbsp;&nbsp; └── app.ts</div>
+<div>├── prisma/</div>
+<div>│&nbsp;&nbsp; └── schema.prisma</div>
+<div>├── migrations/</div>
+<div>└── .env</div>
+</div>
+
+<div>
+<div style="font-size: 12px; font-weight: 500; color: var(--color-text-secondary); margin-bottom: 8px; font-family: var(--font-sans);">Mobile app</div>
+<div style="color: var(--color-text-secondary);">printease-mobile/</div>
+<div>├── app/</div>
+<div>│&nbsp;&nbsp; ├── (auth)/</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── login.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── register.tsx</div>
+<div>│&nbsp;&nbsp; ├── (main)/</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── upload.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── print-options.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── nearby-shops.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── checkout.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── order-status.tsx</div>
+<div>│&nbsp;&nbsp; └── _layout.tsx</div>
+<div>├── components/</div>
+<div>│&nbsp;&nbsp; ├── DocumentPicker.tsx</div>
+<div>│&nbsp;&nbsp; ├── PrintOptionsForm.tsx</div>
+<div>│&nbsp;&nbsp; ├── ShopCard.tsx</div>
+<div>│&nbsp;&nbsp; └── MapView.tsx</div>
+<div>├── hooks/</div>
+<div>│&nbsp;&nbsp; ├── useLocation.ts</div>
+<div>│&nbsp;&nbsp; └── useOrderStatus.ts</div>
+<div>├── services/</div>
+<div>│&nbsp;&nbsp; ├── api.ts</div>
+<div>│&nbsp;&nbsp; └── notifications.ts</div>
+<div>└── store/ (Zustand)</div>
+<br/>
+<div style="font-size: 12px; font-weight: 500; color: var(--color-text-secondary); margin: 8px 0; font-family: var(--font-sans);">Shop dashboard (React web)</div>
+<div style="color: var(--color-text-secondary);">printease-shop-dashboard/</div>
+<div>├── src/</div>
+<div>│&nbsp;&nbsp; ├── pages/</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── Dashboard.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── Orders.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── OrderDetail.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── Analytics.tsx</div>
+<div>│&nbsp;&nbsp; ├── components/</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; ├── OrderCard.tsx</div>
+<div>│&nbsp;&nbsp; │&nbsp;&nbsp; └── RevenueChart.tsx</div>
+<div>│&nbsp;&nbsp; └── ws/ (WebSocket)</div>
+<br/>
+<div style="font-size: 12px; font-weight: 500; color: var(--color-text-secondary); margin: 8px 0; font-family: var(--font-sans);">Admin panel (React web)</div>
+<div style="color: var(--color-text-secondary);">printease-admin/</div>
+<div>├── src/pages/</div>
+<div>│&nbsp;&nbsp; ├── AllShops.tsx</div>
+<div>│&nbsp;&nbsp; ├── PricingConfig.tsx</div>
+<div>│&nbsp;&nbsp; ├── Revenue.tsx</div>
+<div>│&nbsp;&nbsp; └── ShopInsights.tsx</div>
+
+</div>
+</div>
+</div>
